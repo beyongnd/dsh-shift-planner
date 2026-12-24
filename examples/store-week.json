@@ -1,0 +1,15 @@
+{
+  "from": "2027-01-04",
+  "to": "2027-01-10",
+  "staff": [
+    { "id": "zhangsan", "name": "张三", "skills": ["收银"], "maxHoursPerWeek": 40, "prefer": [{ "shiftId": "早班" }] },
+    { "id": "lisi", "name": "李四", "skills": ["收银"], "maxHoursPerWeek": 32, "timeOff": ["2027-01-06"] },
+    { "id": "wangwu", "name": "王五", "skills": ["收银", "理货"], "maxHoursPerWeek": 24, "availability": [{ "days": ["sat", "sun"], "from": "08:00", "to": "22:00" }] },
+    { "id": "zhaoliu", "name": "赵六", "skills": ["收银"], "maxHoursPerWeek": 40, "avoid": [{ "shiftId": "晚班" }] }
+  ],
+  "shifts": [
+    { "id": "早班", "start": "08:00", "end": "14:00", "headcount": 1, "weekendHeadcount": 2, "skill": "收银" },
+    { "id": "晚班", "start": "14:00", "end": "20:00", "headcount": 1, "weekendHeadcount": 2, "skill": "收银" }
+  ],
+  "rules": { "minRestHours": 11 }
+}

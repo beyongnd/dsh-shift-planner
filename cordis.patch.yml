@@ -1,0 +1,8 @@
+# dsh-shift-planner bundle layer: inserts the automatic roster row.
+# Override options under this row in your profile's cordis.patch.yml, e.g.
+#   - id: dsh-shift-planner
+#     config:
+#       defaultEffort: thorough
+- insert:
+    - id: dsh-shift-planner
+      name: dsh-shift-planner

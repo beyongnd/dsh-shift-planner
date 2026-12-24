@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shift Planner",
+    "description": "Automatic staff scheduling for DSH: turn staff availability, skills, time off and shift demand into a fair roster that honors hard constraints, explains every conflict, and exports to xlsx / csv / ics / html / markdown."
+  }
+}

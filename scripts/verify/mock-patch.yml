@@ -1,0 +1,19 @@
+# Overlay for one verification round: route the headless profile's model to a local mock.
+- id: llm-pi-ai
+  config:
+    providers:
+      mock-llm:
+        displayName: Mock LLM
+        apiKeyEnv: MOCK_LLM_API_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:13881/v1
+        models:
+          - id: mock-model
+            name: Mock Model
+            contextWindow: 128000
+            maxTokens: 4096
+            reasoningEfforts: false
+- id: agent-default-model
+  config:
+    provider: mock-llm
+    model: mock-model

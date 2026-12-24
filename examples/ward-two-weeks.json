@@ -1,0 +1,19 @@
+{
+  "from": "2027-01-04",
+  "to": "2027-01-17",
+  "staff": [
+    { "id": "n1", "name": "护士甲", "skills": ["护士"], "maxHoursPerWeek": 40, "maxShiftsPerWeek": 5, "maxWeekends": 2 },
+    { "id": "n2", "name": "护士乙", "skills": ["护士"], "maxHoursPerWeek": 40, "maxShiftsPerWeek": 5, "maxWeekends": 1, "timeOff": [{ "from": "2027-01-11", "to": "2027-01-13" }] },
+    { "id": "n3", "name": "护士丙", "skills": ["护士"], "maxHoursPerWeek": 24, "maxShiftsPerWeek": 3, "availability": [{ "days": [0, 6], "from": "08:00", "to": "20:00" }] },
+    { "id": "n4", "name": "护士丁", "skills": ["护士"], "maxHoursPerWeek": 40, "maxShiftsPerWeek": 5, "maxWeekends": 2 },
+    { "id": "d1", "name": "医生甲", "skills": ["医生"], "maxHoursPerWeek": 48 },
+    { "id": "d2", "name": "医生乙", "skills": ["医生"], "maxHoursPerWeek": 48, "targetHours": 24 }
+  ],
+  "shifts": [
+    { "id": "白班", "start": "08:00", "end": "16:00", "headcount": 1, "skill": "护士" },
+    { "id": "夜班", "start": "16:00", "end": "24:00", "headcount": 1, "skill": "护士" },
+    { "id": "门诊", "start": "08:00", "end": "12:00", "headcount": 1, "skill": "医生", "days": ["mon", "wed", "fri"] }
+  ],
+  "rules": { "minRestHours": 12, "maxConsecutiveDays": 5 },
+  "pinned": [{ "date": "2027-01-04", "shiftId": "夜班", "staffId": "n1" }]
+}
